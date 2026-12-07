@@ -70,16 +70,7 @@
         <th>icon</th>
     </tr>
     <tr>
-        <th>color</th>
-        <td><img src="/projects/agent-substrate/horizontal/color/agent-substrate-horizontal-color.png" width="200"></td>
-        <td><img src="/projects/agent-substrate/stacked/color/agent-substrate-stacked-color.png" width="95"></td>
-        <td><img src="/projects/agent-substrate/icon/color/agent-substrate-icon-color.png" width="75"></td>
-        <td><img src="/projects/agent-substrate/horizontal/color/agent-substrate-horizontal-color.svg" width="200"></td>
-        <td><img src="/projects/agent-substrate/stacked/color/agent-substrate-stacked-color.svg" width="95"></td>
-        <td><img src="/projects/agent-substrate/icon/color/agent-substrate-icon-color.svg" width="75"></td>
-    </tr>
-    <tr>
-        <th>color (with border)</th>
+        <th>color (with white border, for dark bg)</th>
         <td><img src="/projects/agent-substrate/horizontal/color/agent-substrate-horizontal-color-with-border.png" width="200"></td>
         <td><img src="/projects/agent-substrate/stacked/color/agent-substrate-stacked-color-with-border.png" width="95"></td>
         <td><img src="/projects/agent-substrate/icon/color/agent-substrate-icon-color-with-border.png" width="75"></td>
@@ -88,13 +79,13 @@
         <td><img src="/projects/agent-substrate/icon/color/agent-substrate-icon-color-with-border.svg" width="75"></td>
     </tr>
     <tr>
-        <th>black</th>
-        <td><img src="/projects/agent-substrate/horizontal/black/agent-substrate-horizontal-black.png" width="200"></td>
-        <td><img src="/projects/agent-substrate/stacked/black/agent-substrate-stacked-black.png" width="95"></td>
-        <td><img src="/projects/agent-substrate/icon/black/agent-substrate-icon-black.png" width="75"></td>
-        <td><img src="/projects/agent-substrate/horizontal/black/agent-substrate-horizontal-black.svg" width="200"></td>
-        <td><img src="/projects/agent-substrate/stacked/black/agent-substrate-stacked-black.svg" width="95"></td>
-        <td><img src="/projects/agent-substrate/icon/black/agent-substrate-icon-black.svg" width="75"></td>
+        <th>color (without border, for light bg)</th>
+        <td><img src="/projects/agent-substrate/horizontal/color/agent-substrate-horizontal-color.png" width="200"></td>
+        <td><img src="/projects/agent-substrate/stacked/color/agent-substrate-stacked-color.png" width="95"></td>
+        <td><img src="/projects/agent-substrate/icon/color/agent-substrate-icon-color.png" width="75"></td>
+        <td><img src="/projects/agent-substrate/horizontal/color/agent-substrate-horizontal-color.svg" width="200"></td>
+        <td><img src="/projects/agent-substrate/stacked/color/agent-substrate-stacked-color.svg" width="95"></td>
+        <td><img src="/projects/agent-substrate/icon/color/agent-substrate-icon-color.svg" width="75"></td>
     </tr>
     <tr>
         <th>white</th>
@@ -104,6 +95,15 @@
         <td><img src="/projects/agent-substrate/horizontal/white/agent-substrate-horizontal-white.svg" width="200"></td>
         <td><img src="/projects/agent-substrate/stacked/white/agent-substrate-stacked-white.svg" width="95"></td>
         <td><img src="/projects/agent-substrate/icon/white/agent-substrate-icon-white.svg" width="75"></td>
+    </tr>
+    <tr>
+        <th>black</th>
+        <td><img src="/projects/agent-substrate/horizontal/black/agent-substrate-horizontal-black.png" width="200"></td>
+        <td><img src="/projects/agent-substrate/stacked/black/agent-substrate-stacked-black.png" width="95"></td>
+        <td><img src="/projects/agent-substrate/icon/black/agent-substrate-icon-black.png" width="75"></td>
+        <td><img src="/projects/agent-substrate/horizontal/black/agent-substrate-horizontal-black.svg" width="200"></td>
+        <td><img src="/projects/agent-substrate/stacked/black/agent-substrate-stacked-black.svg" width="95"></td>
+        <td><img src="/projects/agent-substrate/icon/black/agent-substrate-icon-black.svg" width="75"></td>
     </tr>
 </table>
 
