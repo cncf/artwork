@@ -684,6 +684,24 @@
         <td><img src="/projects/openeverest/stacked/dark/openeverest-stacked-dark.svg" width="95"></td>
         <td><img src="/projects/openeverest/icon/dark/openeverest-icon-dark.svg" width="75"></td>
     </tr>
+    <tr>
+        <th>white</th>
+        <td><img src="/projects/openeverest/horizontal/white/openeverest-horizontal-white.png" width="200"></td>
+        <td><img src="/projects/openeverest/stacked/white/openeverest-stacked-white.png" width="95"></td>
+        <td><img src="/projects/openeverest/icon/white/openeverest-icon-white.png" width="75"></td>
+        <td><img src="/projects/openeverest/horizontal/white/openeverest-horizontal-white.svg" width="200"></td>
+        <td><img src="/projects/openeverest/stacked/white/openeverest-stacked-white.svg" width="95"></td>
+        <td><img src="/projects/openeverest/icon/white/openeverest-icon-white.svg" width="75"></td>
+    </tr>
+    <tr>
+        <th>black</th>
+        <td><img src="/projects/openeverest/horizontal/black/openeverest-horizontal-black.png" width="200"></td>
+        <td><img src="/projects/openeverest/stacked/black/openeverest-stacked-black.png" width="95"></td>
+        <td><img src="/projects/openeverest/icon/black/openeverest-icon-black.png" width="75"></td>
+        <td><img src="/projects/openeverest/horizontal/black/openeverest-horizontal-black.svg" width="200"></td>
+        <td><img src="/projects/openeverest/stacked/black/openeverest-stacked-black.svg" width="95"></td>
+        <td><img src="/projects/openeverest/icon/black/openeverest-icon-black.svg" width="75"></td>
+    </tr>
 </table>
 
 #### OpenFunction Logos
