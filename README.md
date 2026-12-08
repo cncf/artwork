@@ -99,6 +99,7 @@ You can find t-shirts, hoodies and stickers for Kubernetes at the CNCF [store](h
   * [wasmCloud](examples/incubating.md#wasmcloud-logos)
 * Sandbox Projects
   * [Sandbox Projects A-J](examples/sandbox_a-j.md)
+    * [AIRunway](examples/sandbox_a-j.md#airunway-logos)
     * [Aeraki Mesh](examples/sandbox_a-j.md#aeraki-mesh-logos)
     * [Agent Substrate](examples/sandbox_a-j.md#agent-substrate-logos)
     * [Agones](examples/sandbox_a-j.md#agones-logos)
