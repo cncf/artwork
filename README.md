@@ -147,6 +147,7 @@ You can find t-shirts, hoodies and stickers for Kubernetes at the CNCF [store](h
     * [interLink](examples/sandbox_a-j.md#interlink-logos)
   * [Sandbox Projects K](examples/sandbox_k.md)
     * [k0s](examples/sandbox_k.md#k0s-logos)
+    * [K2s](examples/sandbox_k.md#k2s-logos)
     * [k3s](examples/sandbox_k.md#k3s-logos)
     * [k8sgpt](examples/sandbox_k.md#k8sgpt-logos)
     * [k8up](examples/sandbox_k.md#k8up-logos)
